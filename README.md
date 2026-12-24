@@ -2,7 +2,7 @@
 
 **[一键下载完整工具包 ZIP](https://github.com/Stefan99sun/AirDisplay-Scene-Kit/releases/latest/download/AirDisplay-Scene-Kit.zip)**　·　[阅读交接说明](HANDOVER.md)　·　[复制场景卡](04_Templates/SCENE.md)
 
-登录获授权的 GitHub 账号，下载后完整解压。使用 Codex 时打开解压后的根文件夹，目录里的 [AGENTS.md](AGENTS.md) 会引导读取交接规范。无需安装项目插件或运行脚本。
+[点此直接阅读网页版交接指南](https://stefan99sun.github.io/AirDisplay-Scene-Kit/)。下载后完整解压。使用 Codex 时打开解压后的根文件夹，目录里的 [AGENTS.md](AGENTS.md) 会引导读取交接规范。无需安装项目插件或运行脚本。
 
 | 6.39 英寸 · 取景与单手操作 | 10.2 英寸 · 共享与确认 |
 | --- | --- |
@@ -23,4 +23,4 @@
 
 使用 Blender 4.5.3 LTS 验证。请复制母版后编辑。10.2 英寸为项目名称，概念模型的显示区对角线约 9.93 英寸，详见交接说明。下载包提供 [SHA-256 清单](SHA256SUMS.txt)。
 
-仓库为私有。负责人可在 [访问管理](https://github.com/Stefan99sun/AirDisplay-Scene-Kit/settings/access) 邀请成员。请在团队授权范围内使用。
+本仓库公开可读，下载无需登录。

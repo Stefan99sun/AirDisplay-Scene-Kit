@@ -1,0 +1,131 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>便携交互屏 · 场景共创指南</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101011;color:#e8e6e2;font:17px/1.85 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft Yahei",sans-serif}main{max-width:1060px;margin:auto;padding:56px 5% 100px}h1{font-size:clamp(31px,5vw,54px);letter-spacing:-.04em;margin:5px 0 20px;line-height:1.35}h2{font-size:26px;margin:64px 0 18px;border-top:1px solid #393939;padding-top:26px}a,small,h3{color:#f1c997}small{letter-spacing:.15em}nav{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 36px}nav a,button{background:#242425;border:0;font:inherit;font-size:15px;text-decoration:none;padding:10px 18px;border-radius:10px;color:white;cursor:pointer}nav a:first-child{background:#f1c997;color:#161310;font-weight:650}img{width:100%;height:auto;display:block;border-radius:8px}table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{vertical-align:top;text-align:left;padding:12px 10px;border-bottom:1px solid #333}th{color:#f1c997}pre{background:#202023;padding:22px;white-space:pre-wrap;overflow-wrap:anywhere;border-radius:12px;font:15px/1.8 inherit}code{font-family:inherit}li{margin:10px 0}a:hover,button:hover{opacity:.8}#status{color:#f1c997} @media(max-width:620px){main{padding-top:30px}body{font-size:15px}td,th{padding:9px 4px;font-size:13px}h2{font-size:21px}nav a,button{font-size:14px;padding:8px 11px}pre{padding:12px}}
+</style><main><small>AIR DISPLAY　 /　 SCENE KIT　 1.0</small><h1>便携交互屏 · 场景共创指南</h1>
+<nav><a download href="AirDisplay-Scene-Kit.zip">下载全套文件 · 25 MB</a><a href="HANDOVER.md" download>下载交接文档</a><button id="copy">复制给 Codex 的指令</button></nav><p id="status" role="status"></p>
+<p><strong>v1.0 · 2026-12-24</strong>　沿用同一套设备，探索不同的人、任务和使用环境。先选一款设备，再决定哪一步操作值得交给第二块屏。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>6.39 英寸 · 随身操作</th>
+<th>10.2 英寸 · 共看与核对</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><img src="02_Views/639/Pair.png" alt="小屏"></td>
+<td><img src="02_Views/102/Pair.png" alt="大屏"></td>
+</tr>
+<tr>
+<td><a download href="01_Models/Air_639.blend">打开小屏母版</a> · <a href="https://github.com/Stefan99sun/AirDisplay-Scene-Kit/tree/main/02_Views/639/">标准视图</a></td>
+<td><a download href="01_Models/Air_102.blend">打开大屏母版</a> · <a href="https://github.com/Stefan99sun/AirDisplay-Scene-Kit/tree/main/02_Views/102/">标准视图</a></td>
+</tr>
+<tr>
+<td>双手机用户。主手机继续工作，小屏接手取景、回看、调色等短操作。</td>
+<td>手机与平板双持用户。大屏承接指定课程、路线对照或本人核对。</td>
+</tr>
+</tbody></table></div>
+<p>这是产品定位建议，尚未证实用户会因此放弃第二台设备。主手机保留应用、账号和授权。设计新场景时，先说清主任务和分出去的操作。</p>
+<h2>01　第一次打开</h2>
+<ol>
+<li>完整解压，保留文件夹结构。Blender 可本地使用。使用团队允许的 AI 工具时，登录自己的账号，新会话不会继承原作者的项目记忆。</li>
+<li><strong>用 Codex</strong> 时打开包含本文件的根目录，粘贴下方开场语。<strong>用网页对话</strong> 时直接附上本文件、一张目标尺寸正面、一张相近角度图和一张风格图。若工具不读本地链接，请逐张上传。只做概念探索时无需上传模型。</li>
+<li><strong>用 Blender</strong> 时先另存工作副本。需要准确比例或近景时，以母版渲染为准，生成图只辅助场景探索。</li>
+<li>复制 <a href="04_Templates/SCENE.md">场景卡</a>，用一个动作说明价值。先确认构图和设备关系，再做精细界面。</li>
+</ol>
+<h3>新会话开场语</h3>
+<pre><code class="language-text">请先阅读 HANDOVER.md，按其中的型号和视觉规范与我共创。
+本轮选择【6.39 或 10.2 英寸】，用户是【谁】，当时正在【主任务】，
+被【具体动作】打断。主设备继续【做什么】，便携屏只负责【一项操作】。
+先给出三个有差异的场景，每个写清现有做法、第二屏带来的变化、
+相对手机或平板的优势、验证指标。把推测标为设计建议，不虚构用户证言。
+选定后先核对产品参考图和可见面，再按本文件的画面模板制作一张场景图。
+</code></pre>
+<h2>02　设备尺寸与外观</h2>
+<p>下表按横向摆放记录，单位为毫米。外形长短边取 A01 壳体，厚度取整机几何包围盒，侧键不计入短边。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>核对项</th>
+<th>Air_639</th>
+<th>Air_102</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>机身长 × 宽 × 厚</td>
+<td>144.56 × 87.87 × 4.50</td>
+<td>212.10 × 148.70 × 4.00</td>
+</tr>
+<tr>
+<td>B03 显示区</td>
+<td>139.56 × 82.87</td>
+<td>207.10 × 143.70</td>
+</tr>
+<tr>
+<td>屏幕图稿</td>
+<td>2223 × 1320 px</td>
+<td>按 207.1 ∶ 143.7 制图，示例 2071 × 1437 px</td>
+</tr>
+<tr>
+<td>手持尺度</td>
+<td>接近加宽的手机，可单手抓握</td>
+<td>短边接近小屏长边，优先双手或桌面支撑</td>
+</tr>
+</tbody></table></div>
+<p><strong>型号与尺寸</strong>　10.2 英寸是项目型号名。当前概念模型显示区对角线约 9.93 英寸，示例像素只用于排版。共创沿用现有几何，正式规格需由产品团队确认。同景同距离时，大屏长边约为小屏的 1.47 倍，短边约为 1.69 倍。两张独立渲染的画布大小不能用来比尺。</p>
+<p><strong>外观锁定</strong>　皓月银细喷砂铝、克制的金属切边、R8 机身圆角、四边等宽窄黑框。正面长边中央一枚前摄，背面一枚齐平圆形后摄，窗口直径 5 mm。保留声孔、麦克风、电源和音量键。禁止增加镜头岛、支架、品牌字样或接口。旋转整机，避免镜像翻转导致按键、后摄换边。</p>
+<p><strong>参考优先级</strong>　模型决定几何与材质，02_Views 决定角度和细节，03_Style 只提供构图、光线与情绪。旧封面、场景图中的手持比例和 UI 不作为尺寸依据。金色双弧用于产品展示，任务场景换成对应界面。</p>
+<h2>03　Blender 工作方法</h2>
+<p>已用 Blender 4.5.3 LTS 验证两份副本。每款产品集合有 42 个对象，金色双弧壁纸已内嵌。两份工程均无需外部贴图即可打开。</p>
+<ul>
+<li>小屏选用「双机与斜视渲染」修订工程。打开后若显示 Impact，切换顶部场景到 straight 即可查看正面。大屏使用「外观概念」工程。</li>
+<li>共用场景有 straight、back、edge、rear、cover、pair。小屏另有 portrait、Duo、Impact，大屏另有 angle。先选相机视图，再按 F12 渲染。先改输出目录，避免多人覆盖同名文件。</li>
+<li>进入自建场景时，用 File → Append → 对应 .blend → Collection，追加名称以 <strong>AIR 639</strong> 或 <strong>AIR 102</strong> 开头的完整集合。可用集合实例整体移动。摄影棚和灯光按需另设。两款比例尺均为 0.001，即 1 Blender 单位对应 1 mm。目标文件若为 1 单位等于 1 m，先核对导入长边，再按需统一缩放到 0.14456 m 或 0.21210 m，避免重复换算。</li>
+<li><strong>替换屏幕</strong>　工作副本切到 straight，在「02 显示与前摄」中选 B03 OLED。打开着色器编辑器，在 Image Texture 节点打开新 UI，保留 UV、节点连接、盖板和圆角。多台设备显示不同内容时先让对象数据与材质各自独立。不要直接替换共享壁纸数据。</li>
+<li>新增贴图后执行 File → External Data → Pack Resources，保存，重开后执行 Report Missing Files。用正面和侧面各核一次，再检查最终镜头。</li>
+</ul>
+<h2>04　统一画面风格</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th><a href="03_Style/639_Family.jpg">随拍镜 · 户外侧逆光</a></th>
+<th><a href="03_Style/639_Creative.jpg">取色 · 桌面俯拍</a></th>
+</tr>
+</thead>
+<tbody><tr>
+<td><img src="03_Style/639_Family.jpg" alt="户外合影"></td>
+<td><img src="03_Style/639_Creative.jpg" alt="桌面创作"></td>
+</tr>
+<tr>
+<td><a href="03_Style/102_Course.jpg">亲子分用 · 车窗侧光</a></td>
+<td><a href="03_Style/102_Route.jpg">路线共选 · 双人过肩</a></td>
+</tr>
+<tr>
+<td><img src="03_Style/102_Course.jpg" alt="车厢"></td>
+<td><img src="03_Style/102_Route.jpg" alt="共选"></td>
+</tr>
+</tbody></table></div>
+<p>一张图只讲一个动作。先让人看懂谁在用、屏上是什么、主设备还在做什么。每次选一张场景图作风格参考，避免混用多种光线。</p>
+<pre><code class="language-text">横幅 16:9，写实消费电子生活方式摄影，35–50 mm 自然透视。
+产品以附件中的【型号、正面、斜视或背面】为准。尺寸【填毫米】。
+【人物】正在【地点】做【动作】，主设备在【位置】继续【任务】。
+便携屏由【谁】用【哪只手或支撑物】承托，正面朝向【谁】。
+镜头从【机位】看到【可见面】，手指自然接触机身，不遮住关键操作。
+以【窗光或日光】为单一主光，暖亮部、中性阴影，保留皮肤和金属纹理。
+奶油白、木棕、炭黑为底色，低饱和，避免通篇橙黄。人专注任务，不看镜头。
+屏幕与操作手清晰，环境轻微虚化。保留暗色屏面，精确 UI 后期贴入。
+不拉伸机身，不加镜头和附件，不生成标题、水印、伪文字或多余手指。
+</code></pre>
+<p><strong>示例</strong>　手机固定在三脚架上，家长站到家人身边，单手横握 6.39 英寸屏查看合影。过肩拍摄，前景保留握持手，远处手机后摄朝向家人。小屏预览应来自固定手机的视角。用往返机位次数对比手机倒计时。</p>
+<h2>05　团队交付与复核</h2>
+<p>建议文件夹用 <code>639_家庭合影_姓名_v01</code> 或 <code>102_路线共选_姓名_v01</code>。同一场景下一轮只改一个关键变量，版本递增。保留场景卡、最终提示词、所用参考文件名、可编辑工程、独立 UI 和 16:9 成图，建议长边至少 1920 px。</p>
+<ul>
+<li><input disabled="" type="checkbox"> 设备型号、尺寸、圆角、镜头与按键位置符合所选母版，手掌尺度可信。</li>
+<li><input disabled="" type="checkbox"> 手有支撑，屏幕朝向使用者，屏幕透视与环境反光一致。</li>
+<li><input disabled="" type="checkbox"> 主任务保持进行，第二屏只显示获准内容，重要操作由本人确认。</li>
+<li><input disabled="" type="checkbox"> 文案可读，画面不含真实账户、隐私信息或未授权素材。</li>
+<li><input disabled="" type="checkbox"> 新工程重开无缺图，评审记录区分设计建议和实测结果。</li>
+</ul>
+<p>包中仅含两款母版、15 张产品视图、4 张项目场景图、协作说明与校验清单。源文件归团队管理，建议在获准的协作空间内使用。</p>
+</main><script>
+document.getElementById('copy').onclick=async()=>{let t='请读取 https://stefan99sun.github.io/AirDisplay-Scene-Kit/HANDOVER.md ，按照其中的设备尺寸和摄影风格，先让我选择 6.39 或 10.2 英寸，再结合我的场景提出三个设计方向。需要本地素材时，请先从 https://stefan99sun.github.io/AirDisplay-Scene-Kit/AirDisplay-Scene-Kit.zip 下载并解压到独立的新目录，保留母版。';let p=document.getElementById('status');try{await navigator.clipboard.writeText(t);p.textContent='已复制，请粘贴到 Codex 新会话。'}catch{p.textContent=t}};
+</script></html>
